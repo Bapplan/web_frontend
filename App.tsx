@@ -416,6 +416,11 @@ function App() {
             <p className="text-[8px] md:text-xs text-gray-700 uppercase tracking-widest">
               {FOOTER_CONTENT.copyright}
             </p>
+            <nav aria-label="Dokumen Kalianak Member" className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-3 text-xs text-gray-300">
+              <a href="/member/privacy/" className="hover:text-ember-500 underline underline-offset-4">Kebijakan Privasi Member</a>
+              <a href="/member/terms/" className="hover:text-ember-500 underline underline-offset-4">Syarat Keanggotaan</a>
+              <a href="/member/delete-account/" className="hover:text-ember-500 underline underline-offset-4">Penghapusan Akun</a>
+            </nav>
           </FadeIn>
         </div>
       </section>
